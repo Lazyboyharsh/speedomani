@@ -1,0 +1,48 @@
+<div class="bg-speedRed border-b border-white/10 h-8 flex items-center overflow-hidden">
+    <div class="whitespace-nowrap animate-marquee flex items-center gap-12 text-white font-racing font-bold text-xs tracking-widest">
+        <span><i class="fa-solid fa-flag-checkered text-black mr-2"></i> WELCOME TO SPEEDOMANIA</span>
+        <span><i class="fa-solid fa-bolt text-yellow-300 mr-2"></i> INDIA'S LARGEST GO-KART TRACK</span>
+        <span><i class="fa-solid fa-clock text-black mr-2"></i> OPEN TODAY: 11:00 AM - 11:00 PM</span>
+        <span><i class="fa-solid fa-flag-checkered text-black mr-2"></i> WELCOME TO SPEEDOMANIA</span>
+    </div>
+</div>
+
+<nav class="bg-black border-b border-gray-800 shadow-xl w-full relative z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-20">
+            
+            <div class="flex-shrink-0 flex items-center">
+                <a href="index.html">
+                    <img src="logo.jpeg" alt="Speedomania" class="h-14 w-auto object-contain mix-blend-screen">
+                </a>
+            </div>
+            
+            <div class="hidden md:flex space-x-8 items-center">
+                <a href="index.html#home" class="font-racing text-white hover:text-speedRed transition-colors uppercase text-sm tracking-wider">Home</a>
+                <a href="track.html" class="font-racing text-white hover:text-speedRed transition-colors uppercase text-sm tracking-wider">The Track</a>
+                <a href="index.html#fleet" class="font-racing text-white hover:text-speedRed transition-colors uppercase text-sm tracking-wider">Fleet</a>
+                <a href="pricing.html" class="font-racing text-white hover:text-speedRed transition-colors uppercase text-sm tracking-wider">Pricing</a>
+                
+                <a href="index.html#book" class="bg-speedRed hover:bg-red-700 text-white px-6 py-2 skew-x-[-10deg] border border-red-500 transition-all shadow-[0_0_10px_rgba(220,38,38,0.4)]">
+                    <span class="inline-block skew-x-[10deg] font-racing font-bold text-sm">BOOK SLOT</span>
+                </a>
+            </div>
+
+            <div class="md:hidden flex items-center">
+                <button id="mobile-menu-btn" class="text-white hover:text-speedRed focus:outline-none text-2xl">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden bg-gray-900 border-t border-gray-800 absolute w-full left-0 top-full shadow-2xl">
+        <div class="px-4 py-4 space-y-3 flex flex-col items-center">
+            <a href="index.html#home" class="mobile-link text-white font-racing hover:text-speedRed uppercase tracking-wider">Home</a>
+            <a href="track.html" class="mobile-link text-white font-racing hover:text-speedRed uppercase tracking-wider">The Track</a>
+            <a href="index.html#fleet" class="mobile-link text-white font-racing hover:text-speedRed uppercase tracking-wider">Fleet</a>
+            <a href="pricing.html" class="mobile-link text-white font-racing hover:text-speedRed uppercase tracking-wider">Pricing</a>
+            <a href="index.html#book" class="mobile-link text-speedRed font-racing font-bold uppercase tracking-wider border border-speedRed px-6 py-2 rounded">Book Now</a>
+        </div>
+    </div>
+</nav>

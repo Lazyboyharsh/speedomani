@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Speedomania | India's Largest Go-Kart Track</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,600;0,700;1,900&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        speedRed: '#DC2626',
+                        speedNeon: '#FF0033',
+                        speedDark: '#000000',
+                        speedGray: '#111111',
+                    },
+                    fontFamily: {
+                        sans: ['Montserrat', 'sans-serif'],
+                        racing: ['Orbitron', 'sans-serif'],
+                    },
+                    animation: {
+                        'marquee': 'marquee 25s linear infinite',
+                    },
+                    keyframes: {
+                        marquee: {
+                            '0%': { transform: 'translateX(100%)' },
+                            '100%': { transform: 'translateX(-100%)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: #000000; color: white; overflow-x: hidden; }
+        .hero-bg { background: radial-gradient(circle at center, #1a0505 0%, #000000 100%); position: absolute; inset: 0; z-index: 0; }
+        .grid-overlay { background-image: linear-gradient(rgba(255, 0, 51, 0.1) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 0, 51, 0.1) 1px, transparent 1px); background-size: 50px 50px; position: absolute; inset: 0; opacity: 0.2; mask-image: linear-gradient(to bottom, black 40%, transparent 100%); }
+        .neon-text { text-shadow: 0 0 10px rgba(220, 38, 38, 0.8), 0 0 20px rgba(220, 38, 38, 0.4); }
+        .skew-btn { transform: skewX(-15deg); }
+        .unskew { transform: skewX(15deg); display: inline-block; }
+        .reveal { opacity: 0; transform: translateY(30px); transition: all 0.8s ease-out; }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+    </style>
+</head>
+<body class="antialiased">
+
+    <div id="navbar-placeholder" class="fixed w-full top-0 z-50"></div>
+
+   <section id="home" class="relative h-screen flex items-center justify-center overflow-hidden">
+
+    <!-- Background Video -->
+    <video 
+        class="absolute inset-0 w-full h-full object-cover"
+        autoplay
+        muted
+        loop
+        playsinline
+    >
+        <source src="Go_Karting_Website_Background_Video.mp4" type="video/mp4">
+    </video>
+
+    <!-- Dark overlay -->
+    <div class="absolute inset-0 bg-black/60"></div>
+
+    <!-- Grid overlay -->
+    <div class="grid-overlay absolute inset-0"></div>
+
+    <!-- Gradient bottom fade -->
+    <div class="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-black"></div>
+
+    <!-- CONTENT -->
+    <div class="relative z-10 text-center px-4 mt-20">
+
+        <!-- <div class="inline-flex items-center gap-2 px-6 py-2 border border-red-600/50 bg-red-900/10 rounded-full mb-8 reveal">
+            <i class="fa-solid fa-crown text-speedRed"></i>
+            <span class="text-white font-racing text-xs md:text-sm tracking-[0.3em] font-bold uppercase">
+                Official Racing Partner
+            </span>
+        </div> -->
+
+        <h1 class="font-racing font-black text-6xl md:text-8xl lg:text-9xl mb-6 italic leading-none reveal" style="transition-delay: 100ms;">
+            <span class="block text-transparent bg-clip-text bg-gradient-to-b from-white to-gray-400 drop-shadow-lg">
+                INDIA'S
+            </span>
+            <span class="block text-speedRed neon-text md:-mt-4">
+                LARGEST
+            </span>
+        </h1>
+
+        <p class="text-gray-400 font-sans text-lg md:text-2xl max-w-3xl mx-auto mb-10 font-light reveal" style="transition-delay: 200ms;">
+            Experience the thrill of <span class="text-white font-bold italic">1.2 Kilometers</span> of pure adrenaline.
+            <br>Pro Karts. Night Racing. Zero Compromise.
+        </p>
+
+        <div class="flex flex-col sm:flex-row gap-6 justify-center reveal" style="transition-delay: 300ms;">
+            <button class="skew-btn bg-speedRed px-10 py-4 hover:bg-red-700 transition-all duration-200 group">
+                <span class="unskew font-racing font-bold text-xl flex items-center gap-3">
+                    RACE NOW <i class="fa-solid fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+                </span>
+            </button>
+
+            <button class="skew-btn border-2 border-white px-10 py-4 hover:bg-white hover:text-black transition-colors duration-200">
+                <span class="unskew font-racing font-bold text-xl">
+                    TRACK LAYOUT
+                </span>
+            </button>
+        </div>
+
+    </div>
+</section>
+
+
+     <section id="fleet" class="py-24 carbon-bg border-t border-gray-900">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16 reveal">
+                <h2 class="text-4xl font-racing font-bold text-white mb-4">OUR FLEET</h2>
+                <div class="w-24 h-1 bg-speedRed mx-auto"></div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="group bg-black border border-gray-800 rounded-xl overflow-hidden hover:border-speedRed transition-all duration-300 reveal">
+                    <div class="h-48 bg-gray-800 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1547788469-63a5ba850125?auto=format&fit=crop&w=800&q=80" 
+                             class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110 opacity-80 group-hover:opacity-100">
+                        <div class="absolute top-2 right-2 bg-speedRed text-white text-xs font-bold px-2 py-1 rounded">PRO</div>
+                    </div>
+                    <div class="p-6">
+                        <h4 class="text-2xl font-racing font-bold mb-2">Thunderbolt X1</h4>
+                        <div class="flex justify-between text-gray-400 text-sm mb-4">
+                            <span><i class="fa-solid fa-bolt text-speedRed"></i> Electric</span>
+                            <span>90 km/h</span>
+                        </div>
+                        <p class="text-gray-500 text-sm">High torque, instant acceleration.</p>
+                    </div>
+                </div>
+
+                <div class="group bg-black border border-gray-800 rounded-xl overflow-hidden hover:border-blue-500 transition-all duration-300 reveal" style="transition-delay: 100ms;">
+                    <div class="h-48 bg-gray-800 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1599484889669-e58f2269c4c5?auto=format&fit=crop&w=800&q=80" 
+                             class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110 opacity-80 group-hover:opacity-100">
+                        <div class="absolute top-2 right-2 bg-blue-600 text-white text-xs font-bold px-2 py-1 rounded">JUNIOR</div>
+                    </div>
+                    <div class="p-6">
+                        <h4 class="text-2xl font-racing font-bold mb-2">Spark Cadet</h4>
+                        <div class="flex justify-between text-gray-400 text-sm mb-4">
+                            <span><i class="fa-solid fa-shield text-blue-500"></i> Safety First</span>
+                            <span>45 km/h</span>
+                        </div>
+                        <p class="text-gray-500 text-sm">Adjustable pedals, remote speed control.</p>
+                    </div>
+                </div>
+
+                <div class="group bg-black border border-gray-800 rounded-xl overflow-hidden hover:border-yellow-500 transition-all duration-300 reveal" style="transition-delay: 200ms;">
+                    <div class="h-48 bg-gray-800 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1517524008697-84bbe3c3fd98?auto=format&fit=crop&w=800&q=80" 
+                             class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110 opacity-80 group-hover:opacity-100">
+                        <div class="absolute top-2 right-2 bg-yellow-600 text-white text-xs font-bold px-2 py-1 rounded">DUO</div>
+                    </div>
+                    <div class="p-6">
+                        <h4 class="text-2xl font-racing font-bold mb-2">Tandem GT</h4>
+                        <div class="flex justify-between text-gray-400 text-sm mb-4">
+                            <span><i class="fa-solid fa-users text-yellow-500"></i> 2 Seater</span>
+                            <span>60 km/h</span>
+                        </div>
+                        <p class="text-gray-500 text-sm">Race together. Perfect for couples.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+       <section id="events" class="py-24 bg-gradient-to-b from-black to-gray-900 relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-64 h-64 bg-speedRed/5 rounded-full blur-3xl"></div>
+        <div class="max-w-7xl mx-auto px-4 relative z-10">
+            <div class="text-center mb-16 reveal">
+                <h2 class="text-4xl font-racing font-bold text-white mb-2">BEYOND <span class="text-speedRed">RACING</span></h2>
+                <p class="text-gray-400">Perfect for adrenaline-fueled gatherings</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="group relative h-96 rounded-xl overflow-hidden cursor-pointer reveal">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=80" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-60">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent"></div>
+                    
+                    <div class="absolute bottom-0 left-0 p-8 w-full">
+                        <i class="fa-solid fa-building text-3xl text-speedRed mb-4"></i>
+                        <h3 class="text-2xl font-racing text-white mb-2">CORPORATE</h3>
+                        <p class="text-gray-300 text-sm mb-6 h-0 overflow-hidden group-hover:h-auto transition-all duration-300">Team building events that actually work.</p>
+                        <span class="text-speedRed font-bold text-sm uppercase tracking-widest group-hover:underline">Get Quote <i class="fa-solid fa-arrow-right ml-1"></i></span>
+                    </div>
+                </div>
+
+                <div class="group relative h-96 rounded-xl overflow-hidden cursor-pointer reveal" style="transition-delay: 100ms;">
+                    <img src="https://images.unsplash.com/photo-1530103862676-de3c9da59af7?auto=format&fit=crop&w=800&q=80" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-60">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent"></div>
+                    
+                    <div class="absolute bottom-0 left-0 p-8 w-full">
+                        <i class="fa-solid fa-cake-candles text-3xl text-blue-500 mb-4"></i>
+                        <h3 class="text-2xl font-racing text-white mb-2">BIRTHDAYS</h3>
+                        <p class="text-gray-300 text-sm mb-6 h-0 overflow-hidden group-hover:h-auto transition-all duration-300">Unforgettable parties for kids and adults.</p>
+                        <span class="text-blue-500 font-bold text-sm uppercase tracking-widest group-hover:underline">View Packages <i class="fa-solid fa-arrow-right ml-1"></i></span>
+                    </div>
+                </div>
+
+                <div class="group relative h-96 rounded-xl overflow-hidden cursor-pointer reveal" style="transition-delay: 200ms;">
+                    <img src="https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=800&q=80" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-60">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent"></div>
+                    
+                    <div class="absolute bottom-0 left-0 p-8 w-full">
+                        <i class="fa-solid fa-trophy text-3xl text-yellow-500 mb-4"></i>
+                        <h3 class="text-2xl font-racing text-white mb-2">LEAGUES</h3>
+                        <p class="text-gray-300 text-sm mb-6 h-0 overflow-hidden group-hover:h-auto transition-all duration-300">Join our weekly championship series.</p>
+                        <span class="text-yellow-500 font-bold text-sm uppercase tracking-widest group-hover:underline">Register Now <i class="fa-solid fa-arrow-right ml-1"></i></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+      <section id="pricing" class="py-24 bg-black relative">
+        <div class="max-w-7xl mx-auto px-4 relative z-10">
+            <h2 class="text-center text-5xl font-racing font-black text-white italic mb-16">RACE <span class="text-speedRed">PACKAGES</span></h2>
+
+            <div class="grid md:grid-cols-3 gap-6 items-center">
+                <div class="bg-gray-900 border border-gray-800 p-8 rounded-xl hover:border-gray-600 transition-colors reveal">
+                    <h3 class="font-racing text-white text-2xl uppercase">Rookie</h3>
+                    <div class="my-4 text-gray-400 text-sm">Valid Mon-Thu</div>
+                    <div class="text-4xl font-bold text-white font-racing">₹800 <span class="text-lg font-normal text-gray-500">/ session</span></div>
+                    <ul class="mt-8 space-y-4 text-gray-300 font-sans text-sm">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-speedRed"></i> 10 Mins Track Time</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-speedRed"></i> Safety Gear Included</li>
+                    </ul>
+                    <button class="w-full mt-8 py-3 border border-white text-white font-racing hover:bg-white hover:text-black transition-colors">BOOK NOW</button>
+                </div>
+
+                <div class="bg-black border-2 border-speedRed p-8 rounded-xl transform md:scale-110 shadow-[0_0_30px_rgba(220,38,38,0.2)] relative reveal" style="transition-delay: 100ms;">
+                    <div class="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-speedRed text-white px-6 py-1 font-racing text-sm uppercase tracking-wider skew-x-[-15deg]">
+                        <span class="block skew-x-[15deg] font-bold">Best Seller</span>
+                    </div>
+                    <h3 class="font-racing text-speedRed text-3xl uppercase italic">Pro Racer</h3>
+                    <div class="my-4 text-gray-400 text-sm">Valid All Days</div>
+                    <div class="text-5xl font-bold text-white font-racing">₹2000</div>
+                    <ul class="mt-8 space-y-4 text-white font-sans text-sm font-medium">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-speedRed"></i> 3 x 10 Mins Sessions</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-speedRed"></i> Priority Access</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-speedRed"></i> Telemetry Analysis</li>
+                    </ul>
+                    <button class="w-full mt-8 py-4 bg-speedRed text-white font-racing font-bold hover:bg-red-700 transition-colors skew-x-[-5deg]">
+                        <span class="block skew-x-[5deg]">BOOK NOW</span>
+                    </button>
+                </div>
+
+                <div class="bg-gray-900 border border-gray-800 p-8 rounded-xl hover:border-gray-600 transition-colors reveal" style="transition-delay: 200ms;">
+                    <h3 class="font-racing text-white text-2xl uppercase">Grand Prix</h3>
+                    <div class="my-4 text-gray-400 text-sm">Group Event (Min 8 Pax)</div>
+                    <div class="text-4xl font-bold text-white font-racing">₹3500 <span class="text-lg font-normal text-gray-500">/ person</span></div>
+                    <ul class="mt-8 space-y-4 text-gray-300 font-sans text-sm">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-speedRed"></i> Practice + Quali + Race</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-speedRed"></i> Podium Ceremony</li>
+                    </ul>
+                    <button class="w-full mt-8 py-3 border border-white text-white font-racing hover:bg-white hover:text-black transition-colors">INQUIRE</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-gray-900 border-t border-gray-800">
+        <div class="max-w-4xl mx-auto px-4">
+            <h2 class="text-3xl font-racing text-white mb-10 text-center">FREQUENT <span class="text-speedRed">QUESTIONS</span></h2>
+            
+            <div class="space-y-4">
+                <div class="bg-black border border-gray-800 rounded-lg overflow-hidden reveal">
+                    <details class="group">
+                        <summary class="flex justify-between items-center font-bold cursor-pointer list-none p-6 text-white">
+                            <span>Is there an age or height limit?</span>
+                            <span class="transition group-open:rotate-180"><i class="fa-solid fa-chevron-down text-speedRed"></i></span>
+                        </summary>
+                        <div class="text-gray-400 px-6 pb-6 text-sm leading-relaxed">
+                            Yes. For Junior Karts, drivers must be at least 8 years old and 1.3m tall. For Pro Karts (Adults), drivers must be 14+ years old and 1.5m tall.
+                        </div>
+                    </details>
+                </div>
+
+                <div class="bg-black border border-gray-800 rounded-lg overflow-hidden reveal">
+                    <details class="group">
+                        <summary class="flex justify-between items-center font-bold cursor-pointer list-none p-6 text-white">
+                            <span>Do I need a driving license?</span>
+                            <span class="transition group-open:rotate-180"><i class="fa-solid fa-chevron-down text-speedRed"></i></span>
+                        </summary>
+                        <div class="text-gray-400 px-6 pb-6 text-sm leading-relaxed">
+                            No driving license is required! We provide a full safety briefing and training before you hit the track.
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="footer-placeholder"></div>
+
+    <script>
+        // Function to load external HTML files
+        async function loadComponents() {
+            try {
+                // 1. Load Navbar
+                const navResponse = await fetch('navbar.html');
+                const navHtml = await navResponse.text();
+                document.getElementById('navbar-placeholder').innerHTML = navHtml;
+                
+                // 2. Load Footer
+                const footerResponse = await fetch('footer.html');
+                const footerHtml = await footerResponse.text();
+                document.getElementById('footer-placeholder').innerHTML = footerHtml;
+
+                // 3. INITIALIZE NAVBAR LOGIC (Must run after Navbar is loaded)
+                initMobileMenu();
+            } catch (error) {
+                console.error("Error loading components:", error);
+                alert("Please run this site on a Local Server (e.g., Live Server in VS Code) to see the Navbar and Footer.");
+            }
+        }
+
+        // Logic for the Mobile Menu (Hamburger)
+        function initMobileMenu() {
+            const btn = document.getElementById('mobile-menu-btn');
+            const menu = document.getElementById('mobile-menu');
+            const links = document.querySelectorAll('.mobile-link');
+            
+            if(btn && menu) {
+                btn.addEventListener('click', () => {
+                    menu.classList.toggle('hidden');
+                    const icon = btn.querySelector('i');
+                    if (menu.classList.contains('hidden')) {
+                        icon.classList.remove('fa-xmark');
+                        icon.classList.add('fa-bars');
+                    } else {
+                        icon.classList.remove('fa-bars');
+                        icon.classList.add('fa-xmark');
+                    }
+                });
+
+                // Close menu when a link is clicked
+                links.forEach(link => {
+                    link.addEventListener('click', () => {
+                        menu.classList.add('hidden');
+                        const icon = btn.querySelector('i');
+                        icon.classList.remove('fa-xmark');
+                        icon.classList.add('fa-bars');
+                    });
+                });
+            }
+        }
+
+        // Run the loader
+        loadComponents();
+
+        // Scroll Reveal Animation (Standard)
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
